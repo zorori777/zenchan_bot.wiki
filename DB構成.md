@@ -128,6 +128,7 @@
 | url       | text        |          | 　|
 | caution       | string        |          | 　|
 | eager_status      | enum        |       ○   | 　|
+| executed_status       | enum        | ○         | 　|
 | user_id       | integer        | ○      | 　|
 
 **index**
