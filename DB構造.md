@@ -94,3 +94,9 @@
 
 # Tag
 
+## 2018/06/10 追記
+# Like
+| column | type | null | uniq |
+|:-----------|------------:|------------:|------------|
+| user_id       | integer      | ○      | 　|
+| diary_id       | integer        | ○         | 　|
