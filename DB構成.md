@@ -95,6 +95,87 @@
 # Tag
 
 ## 2018/06/10 追記
+
+# User
+
+| column | type | null | uniq |
+|:-----------|------------:|------------:|------------|
+| nickname       | string        | ○         | 　○
+| image       | text        | ○         | 　
+
+
+# Plan
+| column | type | null | uniq |
+|:-----------|------------:|------------:|------------|
+| title       | string        | ○         | 　|
+| executed_status       | enum        | ○         | 　|
+| appointed_place       | string        |          | 　|
+| appointed_at       | datetime        |          | 　|
+| executed_at       | datetime        |          | 　|
+| user_id       | integer        | ○      | 　|
+
+**index**
+
+- title
+
+- executed_at
+
+# ToDo
+| column | type | null | uniq |
+|:-----------|------------:|------------:|------------|
+| title       | string        | ○         | 　|
+| image       | text        |          | 　|
+| url       | text        |          | 　|
+| caution       | string        |          | 　|
+| eager_status      | enum        |       ○   | 　|
+| user_id       | integer        | ○      | 　|
+
+**index**
+
+- title
+
+- eager_status
+
+
+# PlanTodo
+| column | type | null | uniq |
+|:-----------|------------:|------------:|------------|
+| plan_id       | integer        | ○         | 　|
+| todo_id       | integer        | ○      | 　|
+
+# Image
+| column | type | null | uniq |
+|:-----------|------------:|------------:|------------|
+| image       | text        | ○         | 　|
+| image_type       | string        | ○      | 　|
+
+# PlanComment
+| column | type | null | uniq |
+|:-----------|------------:|------------:|------------|
+| impressions       | text        | ○         | 　|
+| image       | text        |       | 　|
+| impressional_status       | enum        |       | 　|
+| user_id       | integer        | ○      | 　|
+
+# Diary
+| column | type | null | uniq |
+|:-----------|------------:|------------:|------------|
+| title       | string        |       | 　|
+| contents       | text        | ○         | 　|
+| image       | text        |       | 　|
+| user_id       | integer        | ○      | 　|
+
+**index**
+
+- title
+
+# DiaryComment
+| column | type | null | uniq |
+|:-----------|------------:|------------:|------------|
+| impressions       | text        | ○         | 　|
+| user_id       | integer        | ○      | 　|
+| diary_id       | integer        | ○      | 　|
+
 # DiaryLike
 | column | type | null | uniq |
 |:-----------|------------:|------------:|------------|
