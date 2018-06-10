@@ -11,7 +11,7 @@
 # Plan
 | column | type | null | uniq |
 |:-----------|------------:|------------:|------------|
-| name       | string        | ○         | 　|
+| title       | string        | ○         | 　|
 | executed_status       | enum        | ○         | 　|
 | appointed_place       | string        |          | 　|
 | appointed_at       | datetime        |          | 　|
@@ -20,14 +20,14 @@
 
 **index**
 
-- name
+- title
 
 - executed_at
 
 # ToDo
 | column | type | null | uniq |
 |:-----------|------------:|------------:|------------|
-| name       | string        | ○         | 　|
+| title       | string        | ○         | 　|
 | image       | text        |          | 　|
 | url       | text        |          | 　|
 | caution       | string        |          | 　|
@@ -36,7 +36,7 @@
 
 **index**
 
-- name
+- title
 
 - eager_status
 
@@ -70,14 +70,14 @@
 # Diary
 | column | type | null | uniq |
 |:-----------|------------:|------------:|------------|
-| name       | string        |       | 　|
+| title       | string        |       | 　|
 | contents       | text        | ○         | 　|
 | image       | text        |       | 　|
 | user_id       | integer        | ○      | 　|
 
 **index**
 
-- name
+- title
 
 # DiaryComment
 | column | type | null | uniq |
@@ -95,8 +95,30 @@
 # Tag
 
 ## 2018/06/10 追記
-# Like
+# DiaryLike
 | column | type | null | uniq |
 |:-----------|------------:|------------:|------------|
 | user_id       | integer      | ○      | 　|
 | diary_id       | integer        | ○         | 　|
+
+# TodoLike
+| column | type | null | uniq |
+|:-----------|------------:|------------:|------------|
+| user_id       | integer      | ○      | 　|
+| todo_id       | integer        | ○         | 　|
+
+# TodoComment
+| column | type | null | uniq |
+|:-----------|------------:|------------:|------------|
+| impressions       | text        | ○         | 　|
+| image       | text        |       | 　|
+| todo_id       | integer        |       | 　|
+| user_id       | integer        | ○      | 　|
+
+# TodoTag
+
+| column | type | null | uniq |
+|:-----------|------------:|------------:|------------|
+|  title      | string        | ○         | 　|
+|  user_id      | integer        | ○         | 　|
+|  todo_id      | integer        | ○      | 　|
