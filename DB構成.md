@@ -204,3 +204,13 @@
 |  title      | string        | ○         | 　|
 |  user_id      | integer        | ○         | 　|
 |  todo_id      | integer        | ○      | 　|
+
+## 2018/06/11 追記
+
+# Like
+| column | type | null | uniq |
+|:-----------|------------:|------------:|------------|
+| likeable_type       | string      | ○      | 　|
+| likeable_id       | integer        | ○         | 　|
+
+**todo と diaryのlike機能をpolimophicにて作成**
