@@ -112,7 +112,7 @@
 | appointed_place       | string        |          | 　|
 | appointed_at       | datetime        |          | 　|
 | executed_at       | datetime        |          | 　|
-| user_id       | integer        | ○      | 　|
+| user_id       | references        | ○      | 　|
 
 **index**
 
@@ -129,7 +129,7 @@
 | caution       | string        |          | 　|
 | eager_status      | enum        |       ○   | 　|
 | executed_status       | enum        | ○         | 　|
-| user_id       | integer        | ○      | 　|
+| user_id       | references        | ○      | 　|
 
 **index**
 
@@ -141,8 +141,8 @@
 # PlanTodo
 | column | type | null | uniq |
 |:-----------|------------:|------------:|------------|
-| plan_id       | integer        | ○         | 　|
-| todo_id       | integer        | ○      | 　|
+| plan_id       | references        | ○         | 　|
+| todo_id       | references        | ○      | 　|
 
 # Image
 | column | type | null | uniq |
@@ -164,7 +164,7 @@
 | title       | string        |       | 　|
 | contents       | text        | ○         | 　|
 | image       | text        |       | 　|
-| user_id       | integer        | ○      | 　|
+| user_id       | references        | ○      | 　|
 
 **index**
 
@@ -177,17 +177,17 @@
 | user_id       | integer        | ○      | 　|
 | diary_id       | integer        | ○      | 　|
 
-# DiaryLike
+~~# DiaryLike~~
 | column | type | null | uniq |
 |:-----------|------------:|------------:|------------|
-| user_id       | integer      | ○      | 　|
-| diary_id       | integer        | ○         | 　|
+| user_id       | references      | ○      | 　|
+| diary_id       | references        | ○         | 　|
 
-# TodoLike
+~~# TodoLike~~
 | column | type | null | uniq |
 |:-----------|------------:|------------:|------------|
-| user_id       | integer      | ○      | 　|
-| todo_id       | integer        | ○         | 　|
+| user_id       | references      | ○      | 　|
+| todo_id       | references        | ○         | 　|
 
 # TodoComment
 | column | type | null | uniq |
